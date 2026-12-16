@@ -53,8 +53,9 @@ def fetch_from_today_api(session, headers):
         if val is not None:
             val = int(val) if val == int(val) else val
             
-            # Gold vs Silver check
-            is_gold = "सुन" in rate_type or "gold" in rate_type.lower()
+            # Gold (Fine / Chapawal only, skip Tejabi) vs Silver check
+            is_tejabi = "तेजाबी" in rate_type or "tejabi" in rate_type.lower()
+            is_gold = not is_tejabi and ("सुन" in rate_type or "gold" in rate_type.lower())
             is_silver = "चाँदी" in rate_type or "silver" in rate_type.lower()
             
             # Unit check (10g vs 1 tola)

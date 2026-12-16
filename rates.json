@@ -1625,11 +1625,11 @@
     "timestamp": "2026-12-15",
     "rates": {
       "10g": {
-        "fine_gold_9999": 1,
+        "fine_gold_9999": 213735,
         "silver": 2658
       },
       "1 tola": {
-        "fine_gold_9999": 1,
+        "fine_gold_9999": 249300,
         "silver": 3100
       }
     }
