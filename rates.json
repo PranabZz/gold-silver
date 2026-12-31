@@ -1828,5 +1828,20 @@
         "silver": 3065
       }
     }
+  },
+  {
+    "source": "FENEGOSIDA",
+    "currency": "NPR",
+    "timestamp": "2026-12-31",
+    "rates": {
+      "10g": {
+        "fine_gold_9999": 211675,
+        "silver": 2692
+      },
+      "1 tola": {
+        "fine_gold_9999": 246900,
+        "silver": 3140
+      }
+    }
   }
 ]
